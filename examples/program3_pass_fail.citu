@@ -1,0 +1,15 @@
+// Program 3: pass or fail
+
+int16 marks;
+char result;
+
+parho(marks);
+
+agar (marks >= 50 aur marks <= 100) shuro
+    result medalo 'P';
+khatam
+warna shuro
+    result medalo 'F';
+khatam
+
+likho(result);

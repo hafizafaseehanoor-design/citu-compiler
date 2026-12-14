@@ -1,0 +1,26 @@
+// Program 1: find the first zero in an array
+
+int32 SIZE medalo 5;
+int16 a[5];
+int32 i medalo 0;
+
+a[0] medalo 7;
+a[1] medalo 3;
+a[2] medalo 0;
+a[3] medalo 9;
+a[4] medalo 0;
+
+jabtak (i < SIZE) shuro
+    agar (a[i] = 0) shuro
+        nikal;
+    khatam
+    i medalo (i + 1);
+khatam
+
+agar (i < SIZE) shuro
+    likho("Pehla zero is index par hai: ");
+    likho(i);
+khatam
+warna shuro
+    likho("Array mein koi zero nahi");
+khatam

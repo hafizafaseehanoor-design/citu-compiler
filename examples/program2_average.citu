@@ -1,0 +1,25 @@
+// Program 2: sum and average of N numbers
+
+uint16 n;
+uint16 count medalo 0;
+real num;
+real sum medalo 0.0;
+real avg;
+
+likho("Kitne numbers? ");
+parho(n);
+
+jabtak (count < n) shuro
+    parho(num);
+    sum medalo (sum + num);
+    count medalo (count + 1);
+khatam
+
+agar (n > 0) shuro
+    avg medalo (sum / n);
+    likho("Average: ");
+    likho(avg);
+khatam
+warna shuro
+    likho("n zero hai, average nahi nikal sakta");
+khatam
