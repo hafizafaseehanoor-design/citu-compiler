@@ -14,6 +14,7 @@ Student ID: bscs23207
 | 2     | Lexer and parser            | done   |
 | 3     | Semantic analyzer           | done   |
 | 4     | Intermediate code generator | done   |
+| 4     | Optimizer (Part 2)          | done   |
 
 ## Build and Run
 
@@ -23,7 +24,7 @@ sh run.sh examples/program1_find_zero.citu
 make test
 ```
 
-This writes program1_find_zero.tok, .ast, .sym, .sem, .err and .tac next to the source file.
+This writes program1_find_zero.tok, .ast, .sym, .sem, .err, .tac and .opt next to the source file.
 
 ## Documents
 
@@ -31,3 +32,4 @@ This writes program1_find_zero.tok, .ast, .sym, .sem, .err and .tac next to the 
 - doc/Phase2_Lexer_Parser.md
 - doc/Phase3_Semantic_Analyzer.md
 - doc/Phase4_Code_Generator.md
+- doc/Phase4_Part2_Optimizer.md

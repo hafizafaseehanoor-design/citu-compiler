@@ -1,0 +1,18 @@
+// Shows each optimization of the optimizer
+
+int32 x;
+int32 y medalo 2 + 3 * 4;
+
+x medalo y + 0;
+x medalo x * 1;
+
+agar (1 = 1) shuro
+    likho(x);
+khatam
+
+jabtak (1 = 2) shuro
+    likho(y);
+khatam
+
+likho(-5);
+likho(x + y);

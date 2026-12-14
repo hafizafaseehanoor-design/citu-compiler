@@ -1,0 +1,41 @@
+Program
+  Decl(int32) @3
+    Id(x) [int32]
+  Decl(int32) @4
+    Id(y) [int32]
+    BinOp(+) [int32]
+      Const(2) [int32]
+      BinOp(*) [int32]
+        Const(3) [int32]
+        Const(4) [int32]
+  Assign @6
+    Id(x) [int32]
+    BinOp(+) [int32]
+      Id(y) [int32]
+      Const(0) [int32]
+  Assign @7
+    Id(x) [int32]
+    BinOp(*) [int32]
+      Id(x) [int32]
+      Const(1) [int32]
+  If @9
+    BinOp(=) [int32]
+      Const(1) [int32]
+      Const(1) [int32]
+    StmtList
+      Print @10
+        Id(x) [int32]
+  While @13
+    BinOp(=) [int32]
+      Const(1) [int32]
+      Const(2) [int32]
+    StmtList
+      Print @14
+        Id(y) [int32]
+  Print @17
+    UnOp(-) [int32]
+      Const(5) [int32]
+  Print @18
+    BinOp(+) [int32]
+      Id(x) [int32]
+      Id(y) [int32]
