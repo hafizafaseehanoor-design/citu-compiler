@@ -1,6 +1,7 @@
 #!/bin/sh
 # Runs the compiler phases on one Citu source file:
-# lexer (.tok), parser (.ast and .sym), semantic analyzer (.sem and .err).
+# lexer (.tok), parser (.ast and .sym), semantic analyzer (.sem and .err),
+# intermediate code generator (.tac).
 # Usage: sh run.sh examples/program1_find_zero.citu
 
 if [ $# -ne 1 ]; then
@@ -15,3 +16,4 @@ BASE="${SRC%.*}"
 "$DIR/bin/citu_lexer" "$SRC" || exit 1
 "$DIR/bin/citu_parser" "$BASE.tok" || exit 1
 "$DIR/bin/citu_semantic" "$BASE.ast" || exit 1
+"$DIR/bin/citu_codegen" "$BASE.sem" || exit 1
