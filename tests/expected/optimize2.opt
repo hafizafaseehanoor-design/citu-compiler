@@ -1,0 +1,22 @@
+    a = 6
+    b = 7
+    c = 1
+    i = 0
+    s = 0
+    t1 = a * b
+    x = t1 + c
+    t3 = a * b
+    y = t3 - c
+    print x
+    print y
+L1:
+    t5 = i < 5
+    ifFalse t5 goto L2
+    t6 = a * b
+    t7 = s + t6
+    t8 = i * 2
+    s = t7 + t8
+    i = i + 1
+    goto L1
+L2:
+    print s

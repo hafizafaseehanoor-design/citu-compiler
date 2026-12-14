@@ -15,6 +15,7 @@ Student ID: bscs23207
 | 3     | Semantic analyzer           | done   |
 | 4     | Intermediate code generator | done   |
 | 4     | Optimizer (Part 2)          | done   |
+| 5     | Optimizer 1 and 2           | done   |
 
 ## Build and Run
 
@@ -24,7 +25,7 @@ sh run.sh examples/program1_find_zero.citu
 make test
 ```
 
-This writes program1_find_zero.tok, .ast, .sym, .sem, .err, .tac and .opt next to the source file.
+This writes program1_find_zero.tok, .ast, .sym, .sem, .err, .tac, .opt and .opt2 next to the source file.
 
 ## Documents
 
@@ -33,3 +34,4 @@ This writes program1_find_zero.tok, .ast, .sym, .sem, .err, .tac and .opt next t
 - doc/Phase3_Semantic_Analyzer.md
 - doc/Phase4_Code_Generator.md
 - doc/Phase4_Part2_Optimizer.md
+- doc/Phase5_Optimizers.md

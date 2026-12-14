@@ -1,0 +1,6 @@
+    y = 14
+    x = y
+    print x
+    print -5
+    t8 = x + y
+    print t8

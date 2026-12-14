@@ -1,0 +1,20 @@
+    a = 6
+    b = 7
+    c = 1
+    i = 0
+    s = 0
+    t1 = a * b
+    x = t1 + c
+    y = t1 - c
+    print x
+    print y
+L1:
+    t5 = i < 5
+    ifFalse t5 goto L2
+    t7 = s + t1
+    t8 = i + i
+    s = t7 + t8
+    i = i + 1
+    goto L1
+L2:
+    print s

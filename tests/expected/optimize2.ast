@@ -1,0 +1,61 @@
+Program
+  Decl(int32) @3
+    Id(a)
+    Const(6)
+  Decl(int32) @4
+    Id(b)
+    Const(7)
+  Decl(int32) @5
+    Id(c)
+    Const(1)
+  Decl(int32) @6
+    Id(x)
+  Decl(int32) @7
+    Id(y)
+  Decl(int32) @8
+    Id(i)
+    Const(0)
+  Decl(int32) @9
+    Id(s)
+    Const(0)
+  Assign @11
+    Id(x)
+    BinOp(+)
+      BinOp(*)
+        Id(a)
+        Id(b)
+      Id(c)
+  Assign @12
+    Id(y)
+    BinOp(-)
+      BinOp(*)
+        Id(a)
+        Id(b)
+      Id(c)
+  Print @13
+    Id(x)
+  Print @14
+    Id(y)
+  While @16
+    BinOp(<)
+      Id(i)
+      Const(5)
+    StmtList
+      Assign @17
+        Id(s)
+        BinOp(+)
+          BinOp(+)
+            Id(s)
+            BinOp(*)
+              Id(a)
+              Id(b)
+          BinOp(*)
+            Id(i)
+            Const(2)
+      Assign @18
+        Id(i)
+        BinOp(+)
+          Id(i)
+          Const(1)
+  Print @20
+    Id(s)

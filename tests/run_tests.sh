@@ -22,7 +22,7 @@ for src in "$ROOT"/examples/*.citu "$ROOT"/tests/valid/*.citu; do
     cp "$src" "$WORK/$name.citu"
     result=ok
     sh "$ROOT/run.sh" "$WORK/$name.citu" > /dev/null 2>&1 || result=bad
-    for ext in tok ast sym sem err tac opt; do
+    for ext in tok ast sym sem err tac opt opt2; do
         cmp -s "$WORK/$name.$ext" "$ROOT/tests/expected/$name.$ext" || result=bad
     done
     check "$name" $result
