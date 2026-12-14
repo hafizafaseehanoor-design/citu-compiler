@@ -1,0 +1,2 @@
+5: WARNING: real value assigned to char variable 'c'
+7: WARNING: real value assigned to int16 variable 'x'

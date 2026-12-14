@@ -1,0 +1,2 @@
+real r medalo 7.0;
+r medalo r % 2;

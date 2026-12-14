@@ -1,0 +1,17 @@
+Program
+  Decl(int16) @3
+    Id(x) [int16]
+  Decl(real) @4
+    Id(r) [real]
+    Const(2.5) [real]
+  Decl(char) @5
+    Id(c) [char]
+    Const(1.5) [real]
+  Assign @7
+    Id(x) [int16]
+    Id(r) [real]
+  Assign @8
+    Id(r) [real]
+    Id(x) [int16]
+  Print @9
+    Id(x) [int16]

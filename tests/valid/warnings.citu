@@ -1,0 +1,9 @@
+// A real value put into int16 and char variables gives warnings, not errors
+
+int16 x;
+real r medalo 2.5;
+char c medalo 1.5;
+
+x medalo r;
+r medalo x;
+likho(x);

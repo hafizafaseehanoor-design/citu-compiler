@@ -1,0 +1,4 @@
+2: ERROR: variable 'total' used but not declared
+3: ERROR: variable 'a' is declared twice (first declaration on line 1)
+4: ERROR: nikal used outside a jabtak loop
+5: ERROR: array 'a' used without an index

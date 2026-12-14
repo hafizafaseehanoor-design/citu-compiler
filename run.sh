@@ -1,15 +1,17 @@
 #!/bin/sh
-# Runs the lexer and then the parser on one Citu source file.
-# Usage: ./run.sh examples/program1_find_zero.citu
+# Runs the compiler phases on one Citu source file:
+# lexer (.tok), parser (.ast and .sym), semantic analyzer (.sem and .err).
+# Usage: sh run.sh examples/program1_find_zero.citu
 
 if [ $# -ne 1 ]; then
-    echo "Usage: ./run.sh <file.citu>"
+    echo "Usage: sh run.sh <file.citu>"
     exit 2
 fi
 
 DIR=$(dirname "$0")
 SRC="$1"
-TOK="${SRC%.*}.tok"
+BASE="${SRC%.*}"
 
 "$DIR/bin/citu_lexer" "$SRC" || exit 1
-"$DIR/bin/citu_parser" "$TOK" || exit 1
+"$DIR/bin/citu_parser" "$BASE.tok" || exit 1
+"$DIR/bin/citu_semantic" "$BASE.ast" || exit 1

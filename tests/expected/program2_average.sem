@@ -1,0 +1,52 @@
+Program
+  Decl(uint16) @3
+    Id(n) [uint16]
+  Decl(uint16) @4
+    Id(count) [uint16]
+    Const(0) [int32]
+  Decl(real) @5
+    Id(num) [real]
+  Decl(real) @6
+    Id(sum) [real]
+    Const(0.0) [real]
+  Decl(real) @7
+    Id(avg) [real]
+  Print @9
+    String("Kitne numbers? ")
+  Read @10
+    Id(n) [uint16]
+  While @12
+    BinOp(<) [int32]
+      Id(count) [uint16]
+      Id(n) [uint16]
+    StmtList
+      Read @13
+        Id(num) [real]
+      Assign @14
+        Id(sum) [real]
+        BinOp(+) [real]
+          Id(sum) [real]
+          Id(num) [real]
+      Assign @15
+        Id(count) [uint16]
+        BinOp(+) [int32]
+          Id(count) [uint16]
+          Const(1) [int32]
+  If @18
+    BinOp(>) [int32]
+      Id(n) [uint16]
+      Const(0) [int32]
+    StmtList
+      Assign @19
+        Id(avg) [real]
+        BinOp(/) [real]
+          Id(sum) [real]
+          Id(n) [uint16]
+      Print @20
+        String("Average: ")
+      Print @21
+        Id(avg) [real]
+    Else
+      StmtList
+        Print @24
+          String("n zero hai, average nahi nikal sakta")
