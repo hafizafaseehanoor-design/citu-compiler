@@ -1,0 +1,26 @@
+Program
+  Decl(int16) @3
+    Id(marks)
+  Decl(char) @4
+    Id(result)
+  Read @6
+    Id(marks)
+  If @8
+    BinOp(aur)
+      BinOp(>=)
+        Id(marks)
+        Const(50)
+      BinOp(<=)
+        Id(marks)
+        Const(100)
+    StmtList
+      Assign @9
+        Id(result)
+        Const('P')
+    Else
+      StmtList
+        Assign @12
+          Id(result)
+          Const('F')
+  Print @15
+    Id(result)

@@ -1,0 +1,29 @@
+// Precedence, unary operators, comments and all relational operators
+
+int16 a medalo 2;
+int16 b medalo 3;
+int16 c medalo 4;
+int32 x;
+real r medalo 3.14;
+char ch medalo '7';
+int16 Agar medalo 1; // Agar is an ID, agar is a keyword
+int16 arr[3];
+
+x medalo a + b * c;
+x medalo a - b - c;
+x medalo -a * (b + c) % 5;
+r medalo r / 2.0;
+arr[a - 2] medalo x;
+
+agar (a <= b aur b >= c ya nahi (a != c)) shuro
+    jabtak (x > 0) shuro
+        x medalo x - 1;
+        agar (x = 5) shuro
+            nikal;
+        khatam
+    khatam
+khatam
+
+parho(arr[0]);
+likho(ch);
+likho("done");

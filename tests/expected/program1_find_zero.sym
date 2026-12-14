@@ -1,0 +1,3 @@
+SIZE | int32 | false | 1 | 3
+a    | int16 | true  | 5 | 4
+i    | int32 | false | 1 | 5

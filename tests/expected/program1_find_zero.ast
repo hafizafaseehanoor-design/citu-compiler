@@ -1,0 +1,66 @@
+Program
+  Decl(int32) @3
+    Id(SIZE)
+    Const(5)
+  Decl(int16) @4
+    Id(a)
+    ArraySize(5)
+  Decl(int32) @5
+    Id(i)
+    Const(0)
+  Assign @7
+    Index
+      Id(a)
+      Const(0)
+    Const(7)
+  Assign @8
+    Index
+      Id(a)
+      Const(1)
+    Const(3)
+  Assign @9
+    Index
+      Id(a)
+      Const(2)
+    Const(0)
+  Assign @10
+    Index
+      Id(a)
+      Const(3)
+    Const(9)
+  Assign @11
+    Index
+      Id(a)
+      Const(4)
+    Const(0)
+  While @13
+    BinOp(<)
+      Id(i)
+      Id(SIZE)
+    StmtList
+      If @14
+        BinOp(=)
+          Index
+            Id(a)
+            Id(i)
+          Const(0)
+        StmtList
+          Break @15
+      Assign @17
+        Id(i)
+        BinOp(+)
+          Id(i)
+          Const(1)
+  If @20
+    BinOp(<)
+      Id(i)
+      Id(SIZE)
+    StmtList
+      Print @21
+        String("Pehla zero is index par hai: ")
+      Print @22
+        Id(i)
+    Else
+      StmtList
+        Print @25
+          String("Array mein koi zero nahi")

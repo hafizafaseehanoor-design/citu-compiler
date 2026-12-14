@@ -1,0 +1,98 @@
+Program
+  Decl(int16) @3
+    Id(a)
+    Const(2)
+  Decl(int16) @4
+    Id(b)
+    Const(3)
+  Decl(int16) @5
+    Id(c)
+    Const(4)
+  Decl(int32) @6
+    Id(x)
+  Decl(real) @7
+    Id(r)
+    Const(3.14)
+  Decl(char) @8
+    Id(ch)
+    Const('7')
+  Decl(int16) @9
+    Id(Agar)
+    Const(1)
+  Decl(int16) @10
+    Id(arr)
+    ArraySize(3)
+  Assign @12
+    Id(x)
+    BinOp(+)
+      Id(a)
+      BinOp(*)
+        Id(b)
+        Id(c)
+  Assign @13
+    Id(x)
+    BinOp(-)
+      BinOp(-)
+        Id(a)
+        Id(b)
+      Id(c)
+  Assign @14
+    Id(x)
+    BinOp(%)
+      BinOp(*)
+        UnOp(-)
+          Id(a)
+        BinOp(+)
+          Id(b)
+          Id(c)
+      Const(5)
+  Assign @15
+    Id(r)
+    BinOp(/)
+      Id(r)
+      Const(2.0)
+  Assign @16
+    Index
+      Id(arr)
+      BinOp(-)
+        Id(a)
+        Const(2)
+    Id(x)
+  If @18
+    BinOp(ya)
+      BinOp(aur)
+        BinOp(<=)
+          Id(a)
+          Id(b)
+        BinOp(>=)
+          Id(b)
+          Id(c)
+      UnOp(nahi)
+        BinOp(!=)
+          Id(a)
+          Id(c)
+    StmtList
+      While @19
+        BinOp(>)
+          Id(x)
+          Const(0)
+        StmtList
+          Assign @20
+            Id(x)
+            BinOp(-)
+              Id(x)
+              Const(1)
+          If @21
+            BinOp(=)
+              Id(x)
+              Const(5)
+            StmtList
+              Break @22
+  Read @27
+    Index
+      Id(arr)
+      Const(0)
+  Print @28
+    Id(ch)
+  Print @29
+    String("done")

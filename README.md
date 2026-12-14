@@ -1,19 +1,31 @@
 # Citu Compiler
 
-A compiler for Citu, a small C-like language with Roman Urdu keywords. The compiler is written in C.
+A compiler for Citu, a small C-like language with Roman Urdu keywords.
 
 Student Name: Faseeha Noor
 
 Student ID: bscs23207
 
-## Phase 1: Language Specification
+## Status
 
-The document is in doc/Phase1_Citu_Language_Specification.md. It contains:
+| Phase | Part                        | Status      |
+| ----- | --------------------------- | ----------- |
+| 1     | Language specification      | done        |
+| 2     | Lexer and parser            | done        |
+| 3     | Semantic analyzer           | not started |
+| 4     | Intermediate code generator | not started |
 
-1. Three example programs
-2. The Citu language grammar
-3. The data structures of the compiler
-4. The intermediate file formats
-5. The Git repository details
+## Build and Run
 
-The three example programs are also in the examples folder.
+```
+make
+sh run.sh examples/program1_find_zero.citu
+make test
+```
+
+This writes program1_find_zero.tok, program1_find_zero.ast and program1_find_zero.sym next to the source file.
+
+## Documents
+
+- doc/Phase1_Citu_Language_Specification.md
+- doc/Phase2_Lexer_Parser.md
